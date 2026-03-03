@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabrics of India</title>
+  <link rel="stylesheet" href="/main.css"> </head>
+</head>
+<body>
+  <h1>Types of Indian Fabrics</h1>
+
+ 
+  <form action="/fabrics" method="POST" class="buttons">
+  <button type="submit" value="banarasi_silk" name="choice">
+   Banarasi
+  </button>
+  <button type="submit" value="kashmiri_pashmina" name="choice">
+    Pashmina
+  </button>
+  <button type="submit" value="kanjivaram" name="choice">
+   Kanjivaram
+  </button>
+  <button type="submit" value="bandhani" name="choice">
+    Bandhani
+  </button>
+  <button type="submit" value="phulkari" name="choice">
+    Phulkari
+  </button>
+</form>
+
+
+<div id= "fabricsContainer" >
+  <% if (locals.fabrics) { %>
+
+    <h2 id ="fabricsTitle">
+      <%= fabrics.name %>
+    </h2>
+
+    <p><h3> Origin:<%= fabrics.origin %></h3></p>
+    <h3>About:</h3>
+    <p><%= fabrics.description %></p>
+    <h3>Key Features:</h3>
+
+    <ul>
+        <% fabrics.features.forEach(feature => { %>
+          <li><%= feature %></li>
+        <% }); %>
+      </ul>
+
+    
+
+  <%} else {%>
+    <h2>Click a button to learn more 👆</h2>
+   <%}%>
+
+</div>
+
+  
+</body>
+</html>

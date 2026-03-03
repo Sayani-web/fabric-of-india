@@ -1,0 +1,62 @@
+[
+  {
+    "id": "banarasi_silk",
+    "name": "Banarasi Silk",
+    "origin": "Varanasi, Uttar Pradesh",
+    "material": "Fine Silk",
+    "description": "Known for its gold and silver brocade or zari, fine silk, and opulent embroidery.",
+    "features": [
+      "Heavy Zari work",
+      "Floral and foliate motifs",
+      "Metallic visual effects"
+    ]
+  },
+  {
+    "id": "kashmiri_pashmina",
+    "name": "Kashmiri Pashmina",
+    "origin": "Kashmir",
+    "material": "Pashm (Goat Wool)",
+    "description": "A fine variant of spun cashmere, the animal-hair fiber forming the downy undercoat of the Changthangi goat.",
+    "features": [
+      "Extremely lightweight",
+      "High warmth-to-weight ratio",
+      "Hand-spun and hand-woven"
+    ]
+  },
+  {
+    "id": "kanjivaram",
+    "name": "Kanjivaram Silk",
+    "origin": "Kanchipuram, Tamil Nadu",
+    "material": "Mulberry Silk",
+    "description": "Distinguished by its wide contrast borders and temple patterns, these are considered the 'Queen of Silks'.",
+    "features": [
+      "Heavy silk thread",
+      "Durable texture",
+      "Traditional motifs like peacock and parrot"
+    ]
+  },
+  {
+    "id": "bandhani",
+    "name": "Bandhani",
+    "origin": "Gujarat and Rajasthan",
+    "material": "Cotton or Silk",
+    "description": "A type of tie-dye textile decorated by plucking the cloth with the fingernails into many tiny bindings.",
+    "features": [
+      "Intricate dot patterns",
+      "Vibrant colors",
+      "Crinkled texture when unrolled"
+    ]
+  },
+  {
+    "id": "phulkari",
+    "name": "Phulkari",
+    "origin": "Punjab",
+    "material": "Khaddar (Hand-spun Cotton)",
+    "description": "Literally translates to 'flower work'. It is a unique embroidery technique using darn stitches on the wrong side of the cloth.",
+    "features": [
+      "Geometric flower patterns",
+      "Bright silken threads",
+      "Heavy embroidery covering the base cloth"
+    ]
+  }
+]
